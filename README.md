@@ -1,6 +1,6 @@
 # James Blunt
 
-### [Back to Bedlam](https://www.youtube.com/watch_videos?title=Back%20to%20Bedlam&video_ids=64sWhkynp_c,yJYcrYnAEoU,_clmRy1mqoQ,8AOvnzBQBYM,pVYIKhcgTq4,aQuM1ArilYY,fUYJ55Te3G0,zyAaZcO9W90,oCXMq3JPEm8,MYSU8pSXLcc,8o3qKiwjNtM,CL2etiP4K-o,YeWfePCXcAk,J4tk66HGD9Y,ZzuvhsI2OmQ,-TSjnud8tzA,svjmSQTOO6Y,P0nyycsDjtA,czCwC0BrMc8,fmR5-1vqPR0,SRWKNLDZiHI)
+### [Back to Bedlam](https://www.youtube.com/watch_videos?title=Back%20to%20Bedlam&video_ids=64sWhkynp_c,yJYcrYnAEoU,_clmRy1mqoQ,8AOvnzBQBYM,pVYIKhcgTq4,aQuM1ArilYY,fUYJ55Te3G0,zyAaZcO9W90,oCXMq3JPEm8,MYSU8pSXLcc,8o3qKiwjNtM,CL2etiP4K-o,YeWfePCXcAk,J4tk66HGD9Y,ZzuvhsI2OmQ,-TSjnud8tzA,svjmSQTOO6Y,P0nyycsDjtA,czCwC0BrMc8,QSKCX_aCRV4,SRWKNLDZiHI)
 1. :cd: "[High](https://www.youtube.com/watch?v=64sWhkynp_c)"
 1. :cd: "[You're Beautiful](https://www.youtube.com/watch?v=yJYcrYnAEoU)"
 1. :cd: "[Wisemen](https://www.youtube.com/watch?v=_clmRy1mqoQ)"
@@ -20,10 +20,10 @@
 1. :cd: "[Close Your Eyes](https://www.youtube.com/watch?v=svjmSQTOO6Y)" (from B-side of "Goodbye My Lover")
 1. :fire: "[Where Is My Mind?](https://www.youtube.com/watch?v=P0nyycsDjtA)" (live from La Cigale, Paris, 2005, Pixies cover, from B-side of "Goodbye My Lover")
 1. :cd: "[I Want You](https://www.youtube.com/watch?v=czCwC0BrMc8)" (Bob Dylan cover, from "Listen to Bob Dylan: A Tribute" album)
-1. :fire: "[If There's Any Justice](https://www.youtube.com/watch?v=fmR5-1vqPR0)" (live from Radio 1 Jo Whiley Live Lounge, 2006, Lemar cover, from "Radio 1's Live Lounge" album)
+1. :fire: "[If There's Any Justice](https://www.youtube.com/watch?v=QSKCX_aCRV4)" (live from Radio 1 Jo Whiley Live Lounge, 2006, Lemar cover, from "Radio 1's Live Lounge" album)
 1. :cd: "[Rocky Raccoon](https://www.youtube.com/watch?v=SRWKNLDZiHI)" (The Beatles cover)
 
-### [All the Lost Souls](https://www.youtube.com/watch_videos?title=All%20the%20Lost%20Souls&video_ids=g8vHqU9giRY,qRQ0uBVH-10,3loQ4SEDico,2K_EYasST78,hB5dDyZYNC0,Cx3E0PaLJbs,69vlIQ7Zous,0gS6CBqm4eQ,bNvp7qX24kw,gnUZIMrlPFY,5KnLRoz3kL8,y_IJXtYrHyE,d6bGptrGyRA,aKx59uipW0o,GNaMgweEr9I,_e-_sLxJ1WI,4ubkK4O4Sf8,1L2NMDgDpbE,Jp947NNH6Is)
+### [All the Lost Souls](https://www.youtube.com/watch_videos?title=All%20the%20Lost%20Souls&video_ids=g8vHqU9giRY,qRQ0uBVH-10,3loQ4SEDico,2K_EYasST78,hB5dDyZYNC0,Cx3E0PaLJbs,69vlIQ7Zous,0gS6CBqm4eQ,bNvp7qX24kw,gnUZIMrlPFY,5KnLRoz3kL8,y_IJXtYrHyE,d6bGptrGyRA,aKx59uipW0o,fG63526sZnc,_e-_sLxJ1WI,4ubkK4O4Sf8,1L2NMDgDpbE,Jp947NNH6Is)
 1. :cd: "[1973](https://www.youtube.com/watch?v=g8vHqU9giRY)"
 1. :cd: "[One of the Brightest Stars](https://www.youtube.com/watch?v=qRQ0uBVH-10)"
 1. :cd: "[I'll Take Everything](https://www.youtube.com/watch?v=3loQ4SEDico)"
@@ -38,7 +38,7 @@
 1. :fire: "[Cuz I Love You](https://www.youtube.com/watch?v=y_IJXtYrHyE)" (live from Glastonbury, 2008, Slade cover, from deluxe edition)
 1. :fire: "[Breakfast in America](https://www.youtube.com/watch?v=d6bGptrGyRA)" (live from Hammersmith Apollo, London, 2008, Supertramp cover, from deluxe edition)
 1. :cd: "[Dear Katie](https://www.youtube.com/watch?v=aKx59uipW0o)" (from B-side of "1973")
-1. :cd: "[So Happy](https://www.youtube.com/watch?v=GNaMgweEr9I)" (from B-side of "1973")
+1. :cd: "[So Happy](https://www.youtube.com/watch?v=fG63526sZnc)" (from B-side of "1973")
 1. :fire: "[Young Folks](https://www.youtube.com/watch?v=_e-_sLxJ1WI)" (live from Radio 1 Jo Whiley Live Lounge, 2007, Peter Bjorn and John cover, from B-side of "Carry You Home")
 1. :cd: "[Je réalise](https://www.youtube.com/watch?v=4ubkK4O4Sf8)" (from single by Sinik)
 1. :cd: "[Primavera in anticipo (It Is My Song)](https://www.youtube.com/watch?v=1L2NMDgDpbE)" (from single by Laura Pausini)
@@ -142,7 +142,7 @@
 1. :cd: "[When You're Gone](https://www.youtube.com/watch?v=J3mKJZb9gf0)" (from deluxe edition)
 1. :cd: "[Tears Dry Tonight](https://www.youtube.com/watch?v=a5odIQJzk7k)" (from single by CYRIL)
 
-### [Airplane Mode](https://www.youtube.com/watch_videos?title=Airplane%20Mode&video_ids=GyGSCXs-gmM,QcHlmNEcu18,ZYKcM5p_-NU,bkBhPEu5_V8,Vt60um09aOM,mN5rmFuLZDM,JF9L0fM6QCk,map-aUa6mtk,NXYRKdPmlp4,41ZKc4yiew4,7-44EJvF0aM,lrrS9qqUVaY,zmMQulAR8MU,jS-XC6mUzfg,DCxu7odSrKI,to36twCeqHE)
+### [Airplane Mode](https://www.youtube.com/watch_videos?title=Airplane%20Mode&video_ids=GyGSCXs-gmM,QcHlmNEcu18,ZYKcM5p_-NU,bkBhPEu5_V8,Vt60um09aOM,mN5rmFuLZDM,JF9L0fM6QCk,map-aUa6mtk,NXYRKdPmlp4,41ZKc4yiew4,7-44EJvF0aM,lrrS9qqUVaY,vcyyfxrOP9I,ttRdIdj1LXg,SrHAi3TS0qQ,l9AM_TIvyU8,rfGyh71BxKc)
 1. :cd: "[Circles](https://www.youtube.com/watch?v=GyGSCXs-gmM)"
 1. :cd: "[Time to Time](https://www.youtube.com/watch?v=QcHlmNEcu18)"
 1. :cd: "[Modern Love](https://www.youtube.com/watch?v=ZYKcM5p_-NU)"
@@ -155,7 +155,8 @@
 1. :cd: "[Dancing in My Head](https://www.youtube.com/watch?v=41ZKc4yiew4)"
 1. :cd: "[Oh, Daisy](https://www.youtube.com/watch?v=7-44EJvF0aM)"
 1. :cd: "[This Is Not Forever](https://www.youtube.com/watch?v=lrrS9qqUVaY)"
-1. :cd: "[Losing You Was Easy](https://www.youtube.com/watch?v=zmMQulAR8MU)" (from Red Eye edition)
-1. :cd: "[You Never Learn, Do Ya?](https://www.youtube.com/watch?v=jS-XC6mUzfg)" (from Red Eye edition)
-1. :cd: "[A Little Longer](https://www.youtube.com/watch?v=DCxu7odSrKI)" (from Red Eye edition)
-1. :cd: "[Don't Leave a Light On](https://www.youtube.com/watch?v=to36twCeqHE)" (from Red Eye edition)
+1. :cd: "[Losing You Was Easy](https://www.youtube.com/watch?v=vcyyfxrOP9I)" (from Red Eye edition)
+1. :cd: "[You Never Learn, Do Ya?](https://www.youtube.com/watch?v=ttRdIdj1LXg)" (from Red Eye edition)
+1. :cd: "[A Little Longer](https://www.youtube.com/watch?v=SrHAi3TS0qQ)" (from Red Eye edition)
+1. :cd: "[Don't Leave a Light On](https://www.youtube.com/watch?v=l9AM_TIvyU8)" (from Red Eye edition)
+1. :cd: "[Another Year](https://www.youtube.com/watch?v=rfGyh71BxKc)" (from Long-Haul edition)
